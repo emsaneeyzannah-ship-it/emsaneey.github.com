@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My AI Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      padding: 60px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #2563eb, #1e40af);
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: #94a3b8;
+    }
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AI-Built Website</h1>
+  <p>Built with AI • Hosted Free • Powered by GitHub</p>
+</header>
+
+<section>
+  <div class="card">
+    <h2>About Me</h2>
+    <p>I build modern websites using AI tools, automation, and smart design. Fast, clean, and scalable.</p>
+  </div>
+
+  <div class="card">
+    <h2>What I Do</h2>
+    <ul>
+      <li>AI Website Creation</li>
+      <li>Landing Pages</li>
+      <li>Portfolio & Business Sites</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Contact</h2>
+    <p>Email: your@email.com</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 • Built with AI
+</footer>
+
+</body>
+</html>
